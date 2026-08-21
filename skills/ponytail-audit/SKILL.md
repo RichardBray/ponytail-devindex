@@ -28,6 +28,19 @@ Deps the stdlib or platform already ships, single-implementation interfaces,
 factories with one product, wrappers that only delegate, files exporting one
 thing, dead flags and config, hand-rolled stdlib.
 
+Unsure whether a dep is still needed or the stdlib/platform absorbed it? One
+keyless check, no API key and no install:
+
+`curl -s "https://api.firecrawl.dev/v2/search/developer?query=<feature>+<lang/runtime>+<version>&k=3"`
+
+Ask when the feature landed, never "X replaces Y". `itertools.batched added
+python 3.12` finds PEP 680 and the changelog; `tomllib replaces toml package`
+finds blog posts and keyword noise. Include the language or runtime to survive
+name collisions across ecosystems.
+
+Evidence, not verdict. The ladder still decides, and no finding waits on a
+network call.
+
 ## Output
 
 One line per finding, ranked: `<tag> <what to cut>. <replacement>. [path]`.
