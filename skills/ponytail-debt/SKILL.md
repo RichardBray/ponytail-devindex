@@ -38,7 +38,11 @@ trigger gets a `no-trigger` tag, those are the ones that silently rot.
 A row whose upgrade path is "when upstream ships it" can be checked in one
 keyless call, no API key and no install:
 
-`curl -s "https://api.firecrawl.dev/v2/search/developer?query=<lib>+<feature>&k=3"`
+`curl -s "https://api.firecrawl.dev/v2/search/developer?query=<feature>+<lang/runtime>+<version>&k=3"`
+
+Ask when the feature landed, never "X replaces Y" — the comparison phrasing
+returns blog posts, the feature phrasing returns the changelog or the
+stabilization PR. Include the language or runtime to survive name collisions.
 
 Evidence, not verdict. Tag the row `upstream-now` only if a primary source says
 so; the ledger still reports either way.
