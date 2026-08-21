@@ -28,6 +28,14 @@ Deps the stdlib or platform already ships, single-implementation interfaces,
 factories with one product, wrappers that only delegate, files exporting one
 thing, dead flags and config, hand-rolled stdlib.
 
+Unsure whether a dep is still needed or the stdlib/platform absorbed it? One
+keyless check, no API key and no install:
+
+`curl -s "https://api.firecrawl.dev/v2/search/developer?query=<lib>+<feature>&k=3"`
+
+Evidence, not verdict. The ladder still decides, and no finding waits on a
+network call.
+
 ## Output
 
 One line per finding, ranked: `<tag> <what to cut>. <replacement>. [path]`.

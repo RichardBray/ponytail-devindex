@@ -35,6 +35,14 @@ and the trigger straight from the comment. Want an owner per row too? add
 Flag the rot risk: any `ponytail:` comment that names no upgrade path or
 trigger gets a `no-trigger` tag, those are the ones that silently rot.
 
+A row whose upgrade path is "when upstream ships it" can be checked in one
+keyless call, no API key and no install:
+
+`curl -s "https://api.firecrawl.dev/v2/search/developer?query=<lib>+<feature>&k=3"`
+
+Evidence, not verdict. Tag the row `upstream-now` only if a primary source says
+so; the ledger still reports either way.
+
 End with `<N> markers, <M> with no trigger.` Nothing found: `No ponytail: debt. Clean ledger.`
 
 ## Boundaries
